@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Альмир Загиров — AI Video Production & Broadcast Direction</title>
+  <meta name="description" content="Портфолио Альмира Загирова — старшего режиссёра отдела «Центр внедрения ИИ» телеканала ТНВ. AI-видеопродакшн 4K, 3D-превизы в Blender, Kling, Seedance, After Effects, локальный GPU-постпродакшн и автоматизация.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ======================================================================
+       STICKY FROSTED HEADER
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-crest" aria-hidden="true"><span>АЗ</span></span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-wordmark">
+          <strong>Альмир Загиров</strong>
+          <small>AI Video Production</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Навигация">
+        <a href="#showreel" class="active">Шоурил</a>
+        <a href="#works">Кейсы</a>
+        <a href="#lab">3D ↔ AI</a>
+        <a href="#pipeline">Пайплайн</a>
+        <a href="#about">Обо мне</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="openSearchBtn" title="Поиск по кейсам и стеку (Ctrl+K)" aria-label="Поиск">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+          </svg>
+        </button>
+        <span class="header-sep"></span>
+        <a class="header-ext" href="https://t.me/Helldem" target="_blank" rel="noopener">Telegram</a>
+        <a class="header-ext" href="https://kazan.hh.ru/resume/6830be57ff1030ad0b0039ed1f465979713935" target="_blank" rel="noopener">hh.ru</a>
+        <a class="header-ext gold-pill" href="assets/Almir_Zagirov_AI_Production_CV.pdf" target="_blank" rel="noopener">Резюме PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ====================================================================
+         HERO — Chiaroscuro Broadcast Cinema Split
+         ==================================================================== -->
+    <section class="hero">
+      <div class="hero-art" aria-hidden="true">
+        <img src="assets/posters/hero_suanasy.jpg" alt="">
+        <div class="hero-caption">ТНВ · Эфирный 4K AI-продакшн · 2025–2026</div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">AI-продакшн · Телеэфир 4K · 3D-превиз · Автоматизация</p>
+          <h1 class="display-h1">
+            Создаю AI-видео уровня <em>кино и телеэфира</em><span style="margin-left:-0.04em">.</span>
+          </h1>
+          <p class="hero-lede">
+            Старший режиссёр отдела «Центр внедрения ИИ» телеканала ТНВ. Веду генеративный видеопродакшн под ключ — от 3D-превизов в Blender и консистентных персонажей до 4K-мастеринга, клонирования голоса и автоматизации пайплайнов.
+          </p>
+
+          <div class="hero-ctas">
+            <button class="btn-gold" data-open-showreel>
+              Смотреть шоурил <span aria-hidden="true">→</span>
+            </button>
+            <a class="gold-link" href="assets/Almir_Zagirov_AI_Production_CV.pdf" target="_blank" rel="noopener">
+              Скачать резюме PDF <span aria-hidden="true">↗</span>
+            </a>
+            <a class="gold-link" href="https://t.me/Helldem" target="_blank" rel="noopener">
+              Написать в Telegram (@Helldem) <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="status-bar">
+            <span class="status-dot">Открыт к удалённой работе по РФ</span>
+            <span>·</span>
+            <span>Самозанятость оформлена</span>
+            <span>·</span>
+            <span>Казань (UTC+3)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         FEATURED SHOWREEL ("Latest mystery" Editorial Split)
+         ==================================================================== -->
+    <section class="section" id="showreel">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow muted">Главный шоурил</p>
+            <h2 class="section-title">Эфирный шоурил 2025–2026</h2>
+          </div>
+          <a class="gold-link" href="#works">Ко всем 12 кейсам →</a>
+        </div>
+
+        <div class="featured-grid reveal">
+          <div class="video-frame" data-open-showreel role="button" tabindex="0" aria-label="Воспроизвести главный шоурил ТНВ">
+            <img id="showreelPosterImg" src="assets/posters/sr_62.jpg" alt="Шоурил ИИ-отдела телеканала ТНВ">
+            <span class="frame-badge crimson">ТНВ · ЭФИРНЫЙ ШОУРИЛ</span>
+            <span class="play-circle" aria-hidden="true">
+              <svg viewBox="0 0 16 16"><polygon points="4,2 14,8 4,14"/></svg>
+            </span>
+            <span class="frame-duration">01:58 · 1080p 25fps</span>
+          </div>
+
+          <div>
+            <div class="featured-meta">Ноябрь 2025 — Декабрь 2026 · Телеканал ТНВ</div>
+            <h3 class="featured-title">Год внедрения ИИ в реальный телеэфир</h3>
+            <p class="featured-desc">
+              Игровые новогодние сказки в 4K, историческая 35mm-реконструкция, процедурные 3D-заставки на Blender Python, вертикальные проекты 60fps и виртуальные ведущие. Весь цикл — с жёсткими эфирными дедлайнами и контролем качества.
+            </p>
+            <div class="tag-row">
+              <span class="tag gold">Kling 4</span>
+              <span class="tag gold">Seedance</span>
+              <span class="tag gold">Dreamina</span>
+              <span class="tag">Blender 3D</span>
+              <span class="tag">After Effects</span>
+              <span class="tag">Premiere Pro</span>
+              <span class="tag">ElevenLabs</span>
+              <span class="tag">Python / FFmpeg</span>
+            </div>
+            <button class="gold-link" data-open-showreel>
+              Смотреть шоурил и разбор стека →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CURATED WORKS ARCHIVE (Filterable Cinema Grid)
+         ==================================================================== -->
+    <section class="section" id="works">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow muted">Архив проектов · Нажмите на карточку для просмотра</p>
+            <h2 class="section-title">Избранные кейсы</h2>
+          </div>
+
+          <div class="filter-bar" id="worksFilters" role="tablist">
+            <button class="filter-pill active" data-filter="all">Все работы (12)</button>
+            <button class="filter-pill" data-filter="tv">ТВ-эфир 4K</button>
+            <button class="filter-pill" data-filter="previs">3D-превиз → AI</button>
+            <button class="filter-pill" data-filter="vertical">Вертикальные 9:16</button>
+            <button class="filter-pill" data-filter="automation">Код & Voice R&D</button>
+            <button class="filter-pill" data-filter="youtube">YouTube</button>
+          </div>
+        </div>
+
+        <div class="works-grid reveal" id="worksGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         INTERACTIVE LAB: 3D PREVIS <-> FINAL / BEFORE-AFTER / VOICE AI
+         ==================================================================== -->
+    <section class="section lab-section" id="lab">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Интерактивный разбор продакшна</p>
+            <h2 class="section-title">Как рождается кадр — без магии и случайностей</h2>
+          </div>
+        </div>
+
+        <div class="lab-tabs reveal">
+          <button class="lab-tab active" data-tab="paneSync">01 · Синхрон: 3D-превиз ↔ Финал 4K</button>
+          <button class="lab-tab" data-tab="paneBA">02 · Слайдер: Локации До / После</button>
+          <button class="lab-tab" data-tab="paneVoice">03 · Voice AI Lab: Клонирование голоса</button>
+        </div>
+
+        <!-- TAB 1: Synchronized Dual Video Player -->
+        <div class="lab-pane active" id="paneSync">
+          <div class="sync-header">
+            <div class="sync-switcher">
+              <button class="filter-pill active" data-sync-pair="shurale">Шурале (4K)</button>
+              <button class="filter-pill" data-sync-pair="suanasy">Су Анасы (4K)</button>
+              <button class="filter-pill" data-sync-pair="mothersday">День Матери (9:16)</button>
+            </div>
+            <span id="syncNote" style="font-size:0.86rem;color:var(--soft);"></span>
+          </div>
+
+          <div class="sync-grid">
+            <div class="sync-box">
+              <span class="sync-label">Blender 3D Previs · Камера и мизансцена</span>
+              <video id="syncPrevis" muted playsinline preload="metadata"></video>
+            </div>
+            <div class="sync-box">
+              <span class="sync-label">Финал · AI-генерация + 4K Постпродакшн</span>
+              <video id="syncFinal" playsinline preload="metadata"></video>
+            </div>
+          </div>
+
+          <div class="sync-controls">
+            <button class="btn-gold" id="syncPlayBtn" style="min-height:40px;padding:0 18px;">▶ Запустить синхронно</button>
+            <input type="range" class="sync-scrubber" id="syncScrubber" min="0" max="100" value="0" step="0.1" aria-label="Таймлайн сравнения">
+            <span class="sync-time" id="syncTime">00:00 / 00:00</span>
+          </div>
+        </div>
+
+        <!-- TAB 2: Draggable Before / After Comparator -->
+        <div class="lab-pane" id="paneBA">
+          <div class="ba-wrap">
+            <div class="ba-stage" id="baStage">
+              <img id="baAfterImg" src="assets/gallery/suanasy_loc_after.jpg" alt="После">
+              <div class="ba-before-clip" id="baClip">
+                <img id="baBeforeImg" src="assets/gallery/suanasy_loc_before.jpg" alt="До">
+              </div>
+              <div class="ba-handle" id="baHandle">
+                <div class="ba-knob">↔</div>
+              </div>
+              <span class="ba-tag left" id="baLeftLbl">ДО · Исходная локация</span>
+              <span class="ba-tag right" id="baRightLbl">ПОСЛЕ · Магическая трансформация</span>
+            </div>
+
+            <div>
+              <p class="eyebrow">Контроль ключевых кадров</p>
+              <h3 id="baTitle" style="font-family:var(--serif);font-size:2rem;font-weight:400;line-height:1.15;margin:0 0 14px;">
+                Су Анасы — Трансформация локации «До / После»
+              </h3>
+              <p id="baDesc" style="color:var(--soft);font-size:0.94rem;line-height:1.7;margin:0 0 22px;">
+                Потяни золотой ползунок влево/вправо: единая перспектива, свет и геометрия берега сохраняются при полной перестройке атмосферы и появлении волшебного сияния.
+              </p>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button class="filter-pill active" data-ba-set="location">Локация: Дом у озера</button>
+                <button class="filter-pill" data-ba-set="ice">Обледенение: Золотой узор</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: Local Voice Cloning Benchmark Deck -->
+        <div class="lab-pane" id="paneVoice">
+          <div class="voice-grid">
+            <div class="voice-profile">
+              <img src="assets/gallery/amina_portrait.jpg" alt="Виртуальная телеведущая Амина">
+              <div class="voice-profile-body">
+                <div style="font-family:var(--mono);font-size:0.68rem;color:var(--gold);text-transform:uppercase;letter-spacing:0.12em;">R&D · Виртуальная ведущая «Амина»</div>
+                <h3 style="font-family:var(--serif);font-size:1.55rem;font-weight:400;margin:6px 0 8px;">Локальный синтез речи и клонирование голоса</h3>
+                <p style="font-size:0.86rem;color:var(--soft);margin:0;">
+                  Сравнение живого референса диктора и трёх локальных GPU-движков на реальном прогнозе погоды Татарстана (с разметкой ударений и очисткой BS-RoFormer).
+                </p>
+              </div>
+            </div>
+
+            <div class="voice-tracks">
+              <div class="voice-track" data-audio="assets/audio/amina_orig.mp3" role="button" tabindex="0">
+                <span class="voice-play">▶</span>
+                <div>
+                  <div class="voice-title">00 · Оригинал диктора (чистый референс 10 сек)</div>
+                  <p class="voice-note">Вокал очищен от эфирной подложки через локальный BS-RoFormer (SDR 12.9)</p>
+                </div>
+                <div class="voice-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+              </div>
+
+              <div class="voice-track" data-audio="assets/audio/amina_f5tts.mp3" role="button" tabindex="0">
+                <span class="voice-play">▶</span>
+                <div>
+                  <div class="voice-title">01 · F5-TTS Russian v2 (локально на GPU)</div>
+                  <p class="voice-note">Zero-shot клонирование с ручной фонетической разметкой ударений (`+`) под топонимы</p>
+                </div>
+                <div class="voice-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+              </div>
+
+              <div class="voice-track" data-audio="assets/audio/amina_qwen3.mp3" role="button" tabindex="0">
+                <span class="voice-play">▶</span>
+                <div>
+                  <div class="voice-title">02 · Qwen3-TTS 0.6B Base (локально)</div>
+                  <p class="voice-note">Тест компактной модели на интонациях диктора прогноза погоды</p>
+                </div>
+                <div class="voice-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+              </div>
+
+              <div class="voice-track" data-audio="assets/audio/amina_seedvc.mp3" role="button" tabindex="0">
+                <span class="voice-play">▶</span>
+                <div>
+                  <div class="voice-title">03 · Edge-TTS + Seed-VC 44kHz (Voice Conversion)</div>
+                  <p class="voice-note">Гибридная связка: стабильный темп базового TTS + перенос тембра в 44.1 kHz через BigVGAN v2</p>
+                </div>
+                <div class="voice-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ENGINEERING PIPELINE (3-Column Editorial Cards)
+         ==================================================================== -->
+    <section class="section" id="pipeline">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow muted">Подход к производству</p>
+            <h2 class="section-title">Почему кадр не «плывёт» и укладывается в дедлайн</h2>
+          </div>
+        </div>
+
+        <div class="pipeline-grid reveal">
+          <article class="editorial-card">
+            <div class="editorial-num">01 · Режиссура &amp; Превиз</div>
+            <h3>Контролируемый AI-кинематограф</h3>
+            <p>
+              Не полагаюсь на «рулетку промптов». Сначала собираю 16:9 turnaround-листы персонажей, референсы ключевых деталей и 3D-превиз камер в Blender — только потом генерирую шоты в Kling, Seedance и Dreamina.
+            </p>
+            <div class="editorial-stack">Blender 5.2 · Kling 4 · Seedance · Dreamina · Midjourney · Veo</div>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-num">02 · Локальный GPU-пост</div>
+            <h3>Эфирное качество 4K и свой голос</h3>
+            <p>
+              Разворачиваю и допиливаю локальные пайплайны: 4K-апскейл на Vulkan, интерполяция до 60fps, нейроматтинг по слоям, очистка вокала и локальное клонирование голоса — это экономит бюджеты на облачных токенах.
+            </p>
+            <div class="editorial-stack">Real-ESRGAN · RIFE · BiRefNet ONNX · Topaz · F5-TTS · Seed-VC · Audition</div>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-num">03 · Автоматизация</div>
+            <h3>Скрипты для ТВ и контент-заводов</h3>
+            <p>
+              Имею базовое IT-образование программиста: пишу скрипты для After Effects (`.jsx`), процедурные сцены на Blender `bpy`, пайплайны монтажа на Python/FFmpeg и Remotion, настраиваю мультиагентные связки и MCP.
+            </p>
+            <div class="editorial-stack">Python · ExtendScript (.jsx) · Blender bpy · FFmpeg · Remotion · AI Agents</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ABOUT, METRICS, TIMELINE & CONTACTS
+         ==================================================================== -->
+    <section class="section" id="about">
+      <div class="shell">
+        <div class="about-grid reveal">
+          <div class="about-copy">
+            <p class="eyebrow">Обо мне и опыте</p>
+            <h2 class="section-title" style="margin-bottom:22px;">На стыке киношной насмотренности и инженерного кода</h2>
+            <p>
+              Меня зовут <strong>Альмир Загиров</strong> (21 год, Казань). Больше года работаю <strong>старшим режиссёром отдела «Центр внедрения ИИ»</strong> на телеканале ТНВ («Татарстан — Новый Век»): закрываю полный цикл генеративного видеопродакшна, 3D-превизов, эфирной графики и R&amp;D, а также курирую работу команды.
+            </p>
+            <p>
+              По образованию — программист (МЦК-КТИТС, 2025), сейчас продолжаю обучение на прикладной математике в КГЭУ. За счёт сочетания режиссуры, классического монтажа (Premiere Pro / After Effects / Audition) и программирования на Python умею не только «делать красиво руками», но и собирать воспроизводимые AI-конвейеры.
+            </p>
+
+            <div class="metrics-row">
+              <div class="metric">
+                <div class="metric-val">1+ год</div>
+                <div class="metric-lbl">Старший режиссёр AI-отдела на ТВ</div>
+              </div>
+              <div class="metric">
+                <div class="metric-val">4K · 60fps</div>
+                <div class="metric-lbl">Эфирный и кино-пайплайн под ключ</div>
+              </div>
+              <div class="metric">
+                <div class="metric-val">30+</div>
+                <div class="metric-lbl">Эфирных, YouTube и коммерческих проектов</div>
+              </div>
+            </div>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-date">Ноябрь 2025 — н.в. · 1 год 2 мес.</div>
+                <div class="timeline-role">Телерадиокомпания ТНВ — Старший режиссёр, «Центр внедрения ИИ»</div>
+                <p>Полный цикл AI-видео для телеэфира и соцсетей, 3D-превизы в Blender, автоматизация погоды в AE, локальный 4K-постпродакшн и клонирование голоса, курирование команды.</p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">2025 — н.в. · Собственные &amp; коммерческие проекты</div>
+                <div class="timeline-role">AI Video Producer — YouTube («Чур и Морок») &amp; коммерческие заказы</div>
+                <p>Документальные 4K-выпуски, Vox/Чтиво motion-графика (Remotion / Python / FFmpeg), рекламные и вертикальные ролики под ключ.</p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">2023 — 2025 · МЦК-КТИТС &amp; IT-парк им. Башира Рамеева</div>
+                <div class="timeline-role">Инженер-программист · Сценарист (включая церемонии BRICS)</div>
+                <p>Разработка ПО (C# / .NET / SQL), медиасерверы и свет/видео на мероприятиях, сценарии крупных событий и практика в отделе стартапов IT-парка.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-visual-card" id="contacts">
+            <div class="about-visual-img">
+              <img src="assets/gallery/shurale_sheet.jpg" alt="Концепт-лист персонажа Шурале">
+            </div>
+
+            <div class="contact-panel">
+              <p class="eyebrow" style="margin-bottom:8px;">Контакты и формат работы</p>
+              <h3>Обсудить вакансию или проект</h3>
+              <p>Рассматриваю удалённую работу (фулл-тайм / долгосрочные проекты по РФ и миру). Оформлена самозанятость. Нажмите на контакт, чтобы скопировать.</p>
+
+              <div class="contact-list">
+                <a class="contact-row" href="https://t.me/Helldem" target="_blank" rel="noopener">
+                  <span>Telegram</span>
+                  <strong>@Helldem ↗</strong>
+                </a>
+                <button class="contact-row" data-copy="+7 927 411-52-00">
+                  <span>Телефон</span>
+                  <strong>+7 927 411-52-00 ⧉</strong>
+                </button>
+                <button class="contact-row" data-copy="heidem12@mail.ru">
+                  <span>Email</span>
+                  <strong>heidem12@mail.ru ⧉</strong>
+                </button>
+                <a class="contact-row" href="https://kazan.hh.ru/resume/6830be57ff1030ad0b0039ed1f465979713935" target="_blank" rel="noopener">
+                  <span>HeadHunter</span>
+                  <strong>Открыть резюме на hh.ru ↗</strong>
+                </a>
+              </div>
+
+              <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                <a class="btn-gold" style="flex:1;" href="https://t.me/Helldem" target="_blank" rel="noopener">
+                  Написать в Telegram →
+                </a>
+                <a class="btn-outline" href="assets/Almir_Zagirov_AI_Production_CV.pdf" target="_blank" rel="noopener">
+                  Резюме PDF ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand" style="margin-bottom:14px;">
+            <span class="brand-crest"><span>АЗ</span></span>
+            <span class="brand-divider"></span>
+            <span class="brand-wordmark">
+              <strong>Альмир Загиров</strong>
+              <small>AI Video Production</small>
+            </span>
+          </div>
+          <p style="color:var(--soft);font-size:0.86rem;max-width:340px;margin:0;">
+            AI-режиссура, генеративный видеопродакшн 4K, 3D-превизы в Blender, моушн-графика и автоматизация продакшн-пайплайнов.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="#showreel">Главный шоурил</a></li>
+            <li><a href="#works">Архив кейсов (12)</a></li>
+            <li><a href="#lab">Сравнение 3D ↔ AI</a></li>
+            <li><a href="#pipeline">Инженерный пайплайн</a></li>
+            <li><a href="#about">Опыт и контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Основной стек</h4>
+          <ul>
+            <li><a href="#works">Kling 4 · Seedance · Dreamina</a></li>
+            <li><a href="#works">Midjourney · Veo / Flow</a></li>
+            <li><a href="#works">Blender 3D (bpy) · AE (.jsx)</a></li>
+            <li><a href="#works">Premiere Pro · Audition</a></li>
+            <li><a href="#lab">Real-ESRGAN · RIFE · F5-TTS</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Связь</h4>
+          <ul>
+            <li><a href="https://t.me/Helldem" target="_blank" rel="noopener">Telegram: @Helldem ↗</a></li>
+            <li><a href="assets/Almir_Zagirov_AI_Production_CV.pdf" target="_blank" rel="noopener">Резюме (PDF) ↗</a></li>
+            <li><a href="https://kazan.hh.ru/resume/6830be57ff1030ad0b0039ed1f465979713935" target="_blank" rel="noopener">Профиль hh.ru ↗</a></li>
+            <li><a href="tel:+79274115200">+7 927 411-52-00</a></li>
+            <li><a href="mailto:heidem12@mail.ru">heidem12@mail.ru</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Альмир Загиров · AI Video Production Portfolio</span>
+        <span>Казань · Удалённо по РФ и миру · Самозанятость</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       CINEMA CASE-STUDY MODAL
+       ====================================================================== -->
+  <div class="modal-overlay" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-topbar">
+        <div>
+          <div id="modalClient" style="font-family:var(--mono);font-size:0.7rem;color:var(--gold);letter-spacing:0.1em;text-transform:uppercase;"></div>
+          <h3 id="modalTitle" style="font-family:var(--serif);font-size:1.5rem;font-weight:400;margin:2px 0 0;"></h3>
+        </div>
+        <button class="modal-close" id="closeCaseModal" aria-label="Закрыть">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-mode-bar" id="modalModeBar"></div>
+
+        <div class="modal-video-wrap">
+          <video id="modalVideo" controls playsinline></video>
+        </div>
+
+        <div class="modal-info-grid">
+          <div>
+            <p class="eyebrow" style="margin-bottom:8px;">Задача</p>
+            <p id="modalTask" style="color:var(--soft);font-size:0.92rem;margin:0 0 18px;"></p>
+            <p class="eyebrow" style="margin-bottom:8px;">Как собирали пайплайн</p>
+            <ul id="modalPipeline" style="color:var(--soft);font-size:0.9rem;padding-left:18px;margin:0;display:grid;gap:8px;"></ul>
+          </div>
+          <div>
+            <p class="eyebrow" style="margin-bottom:10px;">Инструменты проекта</p>
+            <div class="tag-row" id="modalTools"></div>
+          </div>
+        </div>
+
+        <div class="modal-gallery" id="modalGallery">
+          <p class="eyebrow" style="margin-bottom:4px;">Референс-листы и кадры продакшна (нажмите для увеличения)</p>
+          <div class="modal-gallery-grid" id="modalGalleryGrid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       FROSTED SEARCH OVERLAY MODAL (Ctrl+K)
+       ====================================================================== -->
+  <div class="modal-overlay" id="searchModal" role="dialog" aria-modal="true" aria-label="Поиск по портфолио">
+    <div class="modal-dialog" style="max-width:780px;">
+      <div class="search-input-wrap">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8">
+          <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+        </svg>
+        <input class="search-input" id="searchInput" type="text" placeholder="Поиск: Kling, Blender, 4K, Voice, After Effects...">
+        <button class="modal-close" id="closeSearchModal" aria-label="Закрыть поиск">✕</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX & TOAST -->
+  <div class="lightbox" id="lightbox"><img id="lightboxImg" src="" alt=""></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
